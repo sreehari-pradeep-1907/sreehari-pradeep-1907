@@ -1,27 +1,28 @@
-# 💫 About Me:
-<br><br>I'm a cybersecurity enthusiast and BCA student with a strong passion for offensive security, Linux internals, and security-focused software development. I enjoy building practical tools that solve real-world security problems while continuously exploring system internals and modern cybersecurity techniques.<br><br>I have hands-on experience in penetration testing, digital forensics, Capture The Flag (CTF) competitions, and Linux system administration. My interests extend beyond using security tools—I enjoy understanding how they work and developing my own solutions from the ground up.<br><br>Currently, I'm working on ALPHATRON, an AI-powered Host Intrusion Detection System (HIDS) for Linux, designed to provide intelligent threat detection, real-time monitoring, and automated voice-based security alerts.<br><br>I also contribute to cybersecurity education by creating CTF challenges, participating in research activities, and sharing knowledge with the security community.<br><br> Interests<br><br>* Offensive Security<br>* Linux & System Programming<br>* AI for Cybersecurity<br>* Digital Forensics<br>* Threat Detection & Incident Response<br>* CTF Development & Research<br><br>Always learning. Always building. Always securing.<br>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=octocat"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=octocat&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=octocat&mode=dark&v=2026-11-11" width="100%" alt="The Octocat's repositories as a metro map, one line per language" />
+</picture></a>
 
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sreeharipradeep-) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sreeharipradeep1907@gmail.com) 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=octocat&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=octocat&mode=dark&v=2026-11-11" width="100%" alt="About The Octocat: Open-source maintainer" />
+</picture>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sreehari-pradeep-1907&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sreehari-pradeep-1907&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sreehari-pradeep-1907&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://github.com/octocat/Spoon-Knife"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=octocat&i=0&r=Spoon-Knife&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=octocat&i=0&r=Spoon-Knife&mode=dark&v=2026-11-11" width="49%" alt="Spoon-Knife: This repo is for demonstration purposes only." /></picture></a> <a href="https://github.com/octocat/Hello-World"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=octocat&i=1&r=Hello-World&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=octocat&i=1&r=Hello-World&mode=dark&v=2026-11-11" width="49%" alt="Hello-World: My first repository on GitHub!" /></picture></a>
+<a href="https://github.com/octocat/octocat.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=octocat&i=2&r=octocat.github.io&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=octocat&i=2&r=octocat.github.io&mode=dark&v=2026-11-11" width="49%" alt="octocat.github.io: " /></picture></a> <a href="https://github.com/octocat/hello-worId"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=octocat&i=3&r=hello-worId&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=octocat&i=3&r=hello-worId&mode=dark&v=2026-11-11" width="49%" alt="hello-worId: My first repository on GitHub." /></picture></a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sreehari-pradeep-1907&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=octocat&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=octocat&mode=dark&v=2026-11-11" width="100%" alt="Languages: CSS, HTML, JavaScript" />
+</picture>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=octocat&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=octocat&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sreehari-pradeep-1907&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<a href="https://github.com/octocat">GitHub</a> · <a href="https://github.blog">Website</a>
 
----
-[![](https://komarev.com/ghpvc/?username=sreehari-pradeep-1907&icon=6&color=11)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=octocat">GitSkins</a></sub>
